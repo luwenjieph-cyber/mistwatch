@@ -1,0 +1,21 @@
+{
+  "name": "雾境守望 · Mistwatch",
+  "short_name": "Mistwatch",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "description": "六兵入阵，守到天明。A solo pixel-art defense game.",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c1218",
+  "theme_color": "#10171c",
+  "icons": [
+    {
+      "src": "mistwatch.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    }
+  ]
+}
